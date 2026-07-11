@@ -1,0 +1,14 @@
+# Unity缓存目录
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+Build/
+Builds/
+# 项目工程文件
+*.csproj
+*.sln
+# 系统垃圾文件
+.DS_Store
+Thumbs.db

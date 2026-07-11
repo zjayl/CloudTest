@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d989861ef825b2e4fb3cbcd03f532909, type: 3}
+  m_Name: ion.cesium.com
+  m_EditorClassIdentifier: 
+  serverUrl: https://ion.cesium.com
+  apiUrl: https://api.cesium.com
+  oauth2ApplicationID: 381
+  defaultIonAccessTokenId: d51c35c0-bc77-44b7-b49b-6a1a7eec829e
+  defaultIonAccessToken: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJkNTFjMzVjMC1iYzc3LTQ0YjctYjQ5Yi02YTFhN2VlYzgyOWUiLCJpZCI6NDQ3OTE0LCJzdWIiOiJaSmF5bCIsImlzcyI6Imh0dHBzOi8vYXBpLmNlc2l1bS5jb20iLCJhdWQiOiJDbG91ZFRlc3QgKENyZWF0ZWQgYnkgQ2VzaXVtIEZvciBVbml0eSkiLCJpYXQiOjE3ODM3NDkyMzh9.pBzcTs8zXHsHhJbhRNr4tSz-T5uEB67T7weF4SzEDMo
